@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>作品演示 · 寻味中华</title>
+<meta name="description" content="寻味中华——介绍中国八大菜系、名菜小吃与传统饮食文化的课程实训网站。">
+<link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/swiper@11.0.3/swiper-bundle.min.css">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="demo">
+<div class="bg-mesh"></div><div class="bg-noise"></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div class="site">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">味</span><span class="brand-text"><strong>寻味中华</strong><small>CHINESE FOOD HERITAGE</small></span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg></button>
+    <nav class="site-nav" id="siteNav">
+      <a href="index.html">首页</a>
+      <a href="cuisines.html">八大菜系</a>
+      <a href="dishes.html">名菜图谱</a>
+      <a href="snacks.html">小吃点心</a>
+      <a href="culture.html">饮食文化</a>
+      <a href="contact.html">联系</a>
+      <a href="demo.html" class="active">作品演示</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero"><div class="container"><span class="badge">Demo Video</span><h1>作品效果演示</h1><p>完整讲解视频 · 2 分 56 秒 · 中文字幕</p></div></section>
+
+<section class="section"><div class="container">
+  <div class="demo-video-card reveal">
+    <video class="demo-video" id="demoVideo" controls playsinline preload="metadata" poster="media/demo-poster.jpg">
+      <source src="media/demo.mp4" type="video/mp4">
+    </video>
+    <div class="demo-video-bar">
+      <span class="demo-chip">2 分 56 秒</span>
+      <span class="demo-chip">1280 × 720</span>
+      <span class="demo-chip">中文字幕</span>
+      <span class="demo-hint">七个页面 · 十七段镜头 · 含知识点讲解</span>
+    </div>
+  </div>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="container">
+  <div class="section-head reveal"><span class="section-eyebrow">Storyboard</span><h2 class="section-title">演示分镜与字幕脚本</h2>
+    <p class="section-desc">整段演示 2 分 57 秒，共 17 个镜头；前 12 段巡览页面，后 4 段讲清所用知识点，片尾收束。</p></div>
+  <div class="table-card reveal"><div class="table-scroll"><table class="data-table">
+    <caption>表 5　作品演示分镜表（总时长 2:57）</caption>
+    <thead><tr><th>镜头</th><th>时长</th><th>画面内容</th><th>字幕要点</th></tr></thead>
+    <tbody>
+      <tr><td><strong>01</strong></td><td>12s</td><td>首页顶部 · 四区域轮播</td><td>这是《寻味中华》，一个记录中国味道的社区网站。七个页面，从地域、菜系讲到小吃、节气与餐桌礼俗。</td></tr>
+      <tr><td><strong>02</strong></td><td>12s</td><td>西南弹窗 · 四道代表吃食</td><td>首页顶部把中国分成四块：北方、南方、东部沿海和西南；图片和文字都能点开，弹出这一方的四道代表吃食。</td></tr>
+      <tr><td><strong>03</strong></td><td>12s</td><td>风味图谱 · 三帧影像与四板块</td><td>三帧影像缓缓切换，南北、家宴、器皿、茶席四块点开即读，全站还落着细雪。</td></tr>
+      <tr><td><strong>04</strong></td><td>11s</td><td>八大菜系 · 翻转循环轮播</td><td>八大菜系做成首尾相接的翻转轮播，右上角显示序号；菜系谱把干表拆成八张风味牌，烈度一眼看清。</td></tr>
+      <tr><td><strong>05</strong></td><td>9s</td><td>技法四要 · 四段灶台影像</td><td>选料、刀工、火候、调味，四段灶台影像循环播放，配四句行话，一看就懂。</td></tr>
+      <tr><td><strong>06</strong></td><td>12s</td><td>名菜图谱 · 卡片堆叠轮播</td><td>名菜页用卡片堆叠轮播，和首页完全不同；点开一道菜，有来历、有菜谱，还有看色、闻香、品味的提示。</td></tr>
+      <tr><td><strong>07</strong></td><td>12s</td><td>小吃点心 · 钟表榜单</td><td>小吃做成一只钟表盘，点任意刻度，指针就转过去，右栏同步换图换文，卡片翻面是每样来历。</td></tr>
+      <tr><td><strong>08</strong></td><td>11s</td><td>南北双味 · 一天四时辰</td><td>南北双味摆成两摊，北方面香扎实，南方米香甜巧；再往下是一天四时辰的吃食钟点。</td></tr>
+      <tr><td><strong>09</strong></td><td>10s</td><td>饮食文化 · 五问折页</td><td>饮食文化的五个问题做成折页，点开一张读一张：为什么热、为什么有座次、为什么按时令吃。</td></tr>
+      <tr><td><strong>10</strong></td><td>12s</td><td>四季食俗 · 四格翻板与节气轨道</td><td>四季是一块背景板上的四格翻板，春夏秋冬各一格；二十四节气顺着时间横着滑一遍，一年就过去了。</td></tr>
+      <tr><td><strong>11</strong></td><td>9s</td><td>宴席礼序 · 茶席分栏</td><td>宴席礼序四步，从迎客到送客；茶席单独分栏，讲客来奉茶、餐后一盏。</td></tr>
+      <tr><td><strong>12</strong></td><td>10s</td><td>联系页 · 到访卡与联络卡</td><td>左边到访卡，右边两张深色联络卡，写清投稿、合作与回复方式，表单和侧栏齐平。</td></tr>
+      <tr><td><strong>13</strong></td><td>12s</td><td>知识点 · 卡片翻转三维变换</td><td>透视、preserve-3d、rotateY 一百八十度，背面隐藏；点击由 JavaScript 切换 flipped 类名。</td></tr>
+      <tr><td><strong>14</strong></td><td>10s</td><td>知识点 · Swiper 轮播</td><td>这套轮播是我自学 Swiper 插件实现的：coverflow、flip、cards、横滑四种效果，由 effect 与循环参数配置。</td></tr>
+      <tr><td><strong>15</strong></td><td>8s</td><td>知识点 · 折页手风琴与弹窗</td><td>JavaScript 监听点击，用 classList 切换类名，展开或收起。</td></tr>
+      <tr><td><strong>16</strong></td><td>10s</td><td>知识点 · 动效布局与表单校验</td><td>Canvas 粒子；Flex、Grid 与媒体查询；JavaScript 校验手机号与字数。</td></tr>
+      <tr><td><strong>17</strong></td><td>5s</td><td>片尾 · 谢谢观看</td><td>青绿与暖金，页面之间飘着雪；欢迎留下你家乡的那道菜。</td></tr>
+  </tbody>
+  </table></div></div>
+  <div class="note-box reveal" style="margin-top:22px"><strong>成片说明</strong><span>讲解视频已合成在本页：1280×720、25fps、H.264 + AAC，中文字幕烧录在画面底部，旁白为普通话青年男声。源文件在 media/demo.mp4。</span></div>
+</div></section>
+
+
+<section class="section" style="padding-top:0"><div class="container">
+  <div class="section-head reveal"><span class="section-eyebrow">Design Notes</span><h2 class="section-title">设计说明</h2>
+    <p class="section-desc">课程与作品信息统一放在这一页：版式、配色、交互与素材说明。</p></div>
+  <div class="fact-grid">
+    <div class="fact reveal"><div class="ficon">✦</div><div><h4>版式与配色</h4><p>青绿 #0F766E 取青瓷与茶汤，暖金 #C08A3E 应灶火与器皿，米白 #F4F1EB 托底；七页共用同一套间距、圆角与卡片语言。</p></div></div>
+    <div class="fact reveal"><div class="ficon">❄</div><div><h4>氛围动效</h4><p>全站 canvas 生成飘雪，白与暖金两色交替，密度随屏幕宽度自适应；尊重 prefers-reduced-motion，关闭系统动效即停止。</p></div></div>
+    <div class="fact reveal"><div class="ficon">⟳</div><div><h4>四套轮播</h4><p>首页 coverflow 分区、菜系 flip 循环翻转、名菜 cards 堆叠、联系页无轮播；同一插件四种效果，避免样式重复。</p></div></div>
+  </div>
+  <div class="grid-2" style="margin-top:24px">
+    <div class="card reveal" style="cursor:default"><div class="card-body">
+      <span class="badge">交互清单</span>
+      <h3 style="margin-top:8px">点击、翻转、折叠</h3>
+      <p>轮播与卡片点击弹出详情；菜系、名菜、小吃卡片可翻转；文化页五问为折页折叠，四季为巨字翻板；钟表刻度点击后指针同步就位。</p>
+      <div class="tag-cloud" style="margin-top:14px"><span>弹窗</span><span>3D 翻转</span><span>折页</span><span>钟表指针</span></div>
+    </div></div>
+    <div class="card reveal" style="cursor:default"><div class="card-body">
+      <span class="badge">素材与课程信息</span>
+      <h3 style="margin-top:8px">替换与署名</h3>
+      <p>菜品照片为公开图源，技法影像是氛围片段；课程：web。</p>
+      <a class="btn btn-ghost" href="index.html" style="margin-top:12px">回到首页 <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div></div>
+  </div>
+</div></section>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">寻味中华 · CHINESE FOOD HERITAGE</p>
+      <p>一菜一世界，一味一千年。本站为网页设计课程实训作品，仅用于中华传统饮食文化的学习与展示。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="cuisines.html">八大菜系</a></li>
+        <li><a href="dishes.html">名菜图谱</a></li>
+        <li><a href="snacks.html">小吃点心</a></li>
+        <li><a href="culture.html">饮食文化</a></li>
+        <li><a href="demo.html">作品演示</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系我们</h4>
+      <p>制作人员：【姓名】　学号：【学号】</p>
+      <p>邮箱：【email@example.com】　电话：【13XXXXXXXXX】</p>
+      <p>课程：网页设计与制作实训</p>
+    </div>
+  </div>
+  <div class="footer-copy"><p>© <span id="year"></span> 寻味中华 版权所有　|　转载请注明出处　|　演示视频与图片为课程素材</p></div>
+</footer>
+</div>
+
+<div class="modal" id="aboutModal" role="dialog" aria-modal="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <h3>关于寻味中华</h3>
+    <p>寻味中华是一门网页设计课程实训作品，以中华传统美食文化为主题，梳理八大菜系、名菜小吃与饮食礼俗。全站使用原生 HTML、CSS 与 JavaScript 构建，轮播采用 Swiper。</p>
+  </div>
+</div>
+
+<div class="food-modal" id="foodModal" aria-hidden="true">
+  <div class="food-modal-backdrop" data-food-close></div>
+  <div class="food-modal-panel" role="dialog" aria-modal="true">
+    <button class="food-modal-close" data-food-close aria-label="关闭">×</button>
+    <header class="food-modal-head">
+      <h3 class="food-modal-title" id="foodModalTitle">标题</h3>
+      <div class="food-modal-desc" id="foodModalDesc">说明</div>
+    </header>
+    <div class="food-grid" id="foodModalGrid"></div>
+  </div>
+</div>
+
+<div id="toast-container" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="返回顶部"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
+
+<script src="https://fastly.jsdelivr.net/npm/swiper@11.0.3/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>名菜图谱 · 寻味中华</title>
+<meta name="description" content="寻味中华——一个记录中国味道的开放社区：地域风味、八大菜系、名菜小吃与节气食俗。">
+<link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/swiper@11.0.3/swiper-bundle.min.css">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="dishes">
+<div class="bg-mesh"></div><div class="bg-noise"></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div class="site">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">味</span><span class="brand-text"><strong>寻味中华</strong><small>CHINESE FOOD HERITAGE</small></span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg></button>
+    <nav class="site-nav" id="siteNav">
+      <a href="index.html">首页</a>
+      <a href="cuisines.html">八大菜系</a>
+      <a href="dishes.html" class="active">名菜图谱</a>
+      <a href="snacks.html">小吃点心</a>
+      <a href="culture.html">饮食文化</a>
+      <a href="contact.html">联系</a>
+      <a href="demo.html">作品演示</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero"><div class="container"><span class="badge">Signature Dishes</span><h1>名菜图谱</h1><p>八道代表名菜 · 图文赏析 · 菜谱拆解</p></div></section>
+
+<section class="section"><div class="container">
+  <div class="section-head reveal"><span class="section-eyebrow">Signature Gallery</span>
+    <h2 class="section-title">名菜展廊</h2>
+    <p class="section-desc">八道名菜，一菜一格：京、川、粤、苏、浙、闽、湘、徽，各有各的做法与讲究。点开画面，看它的来历、吃法与搭配。</p></div>
+  <div class="swiper-frame reveal">
+    <div class="swiper dish-stack">
+      <div class="swiper-wrapper">
+      <div class="swiper-slide dish-slide" data-dish="北京烤鸭">
+        <img src="https://aka.doubaocdn.com/l/Y9tSIH2VAn" alt="北京烤鸭">
+        <div class="cap"><span class="badge" style="background:rgba(255,255,255,.2);color:#fff">京菜</span><h3>北京烤鸭</h3><p>皮酥肉嫩、色泽红润，片皮卷饼配葱丝与甜面酱，皮、肉、蘸料层次分明。</p></div>
+      </div>
+      <div class="swiper-slide dish-slide" data-dish="糖醋鲤鱼">
+        <img src="https://aka.doubaocdn.com/l/g64QHeV4hO" alt="糖醋鲤鱼">
+        <div class="cap"><span class="badge" style="background:rgba(255,255,255,.2);color:#fff">鲁菜</span><h3>糖醋鲤鱼</h3><p>黄河鲤鱼炸至金黄，头尾高昂如跃龙门，糖醋芡汁裹身，外酥里嫩、酸甜开胃。</p></div>
+      </div>
+      <div class="swiper-slide dish-slide" data-dish="麻婆豆腐">
+        <img src="https://aka.doubaocdn.com/l/G2xaFCG4nw" alt="麻婆豆腐">
+        <div class="cap"><span class="badge" style="background:rgba(255,255,255,.2);color:#fff">川菜</span><h3>麻婆豆腐</h3><p>嫩豆腐配牛肉末与郫县豆瓣、花椒面，麻辣鲜香烫嫩，红油亮而不燥。</p></div>
+      </div>
+      <div class="swiper-slide dish-slide" data-dish="白切鸡">
+        <img src="https://aka.doubaocdn.com/l/CoAd71RwjN" alt="白切鸡">
+        <div class="cap"><span class="badge" style="background:rgba(255,255,255,.2);color:#fff">粤菜</span><h3>白切鸡</h3><p>白浸至皮爽肉滑，骨中微带血色为佳，蘸姜葱油食用，清淡鲜美、保留本味。</p></div>
+      </div>
+      <div class="swiper-slide dish-slide" data-dish="松鼠桂鱼">
+        <img src="https://aka.doubaocdn.com/l/a7v9Usei2d" alt="松鼠桂鱼">
+        <div class="cap"><span class="badge" style="background:rgba(255,255,255,.2);color:#fff">苏菜</span><h3>松鼠桂鱼</h3><p>桂鱼改刀成松鼠形，炸至定型后浇滚热糖醋汁，外脆里嫩、形声兼备。</p></div>
+      </div>
+      <div class="swiper-slide dish-slide" data-dish="西湖醋鱼">
+        <img src="https://aka.doubaocdn.com/l/Vaa596H63j" alt="西湖醋鱼">
+        <div class="cap"><span class="badge" style="background:rgba(255,255,255,.2);color:#fff">浙菜</span><h3>西湖醋鱼</h3><p>草鱼饿养去泥味，沸水汆至断生，糖醋轻芡，鲜嫩带蟹味、酸甜适口。</p></div>
+      </div>
+      <div class="swiper-slide dish-slide" data-dish="佛跳墙">
+        <img src="https://aka.doubaocdn.com/l/OXTxQA1F5d" alt="佛跳墙">
+        <div class="cap"><span class="badge" style="background:rgba(255,255,255,.2);color:#fff">闽菜</span><h3>佛跳墙</h3><p>海参、鲍鱼、干贝、鸡鸭等十余种原料分层入坛，酒坛密封慢煨，汤稠味厚。</p></div>
+      </div>
+      <div class="swiper-slide dish-slide" data-dish="东坡肉">
+        <img src="https://aka.doubaocdn.com/l/QvfAol1DmV" alt="东坡肉">
+        <div class="cap"><span class="badge" style="background:rgba(255,255,255,.2);color:#fff">浙菜</span><h3>东坡肉</h3><p>五花肉切方块，黄酒代水、慢火焖炖，色泽红亮、肥而不腻，酥烂成形而不塌。</p></div>
+      </div>
+      </div>
+      <button class="sw-btn sw-prev" aria-label="上一张"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="sw-btn sw-next" aria-label="下一张"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="container">
+  <div class="section-head reveal"><span class="section-eyebrow">Classic Dishes</span><h2 class="section-title">代表名菜</h2>
+    <p class="section-desc">名菜是地方风味技艺的集中体现：选料讲究、刀工成型、火候到位、调味协调。</p></div>
+  <div class="grid-4">
+      <article class="card flip-card reveal" style="--i:0">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><img src="https://aka.doubaocdn.com/l/Y9tSIH2VAn" alt="北京烤鸭照片">
+            <div class="card-body"><span class="badge">京菜</span><h3>北京烤鸭</h3></div></div>
+          <div class="flip-face flip-back"><span class="badge">京菜</span><h3>北京烤鸭</h3><p>皮酥肉嫩、色泽红润，片皮卷饼配葱丝与甜面酱，皮、肉、蘸料层次分明。</p>
+            <p class="flip-extra">明清宫廷御膳，今以全聚德挂炉、便宜坊焖炉两派为代表。</p></div>
+        </div>
+      </article>
+      <article class="card flip-card reveal" style="--i:1">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><img src="https://aka.doubaocdn.com/l/g64QHeV4hO" alt="糖醋鲤鱼照片">
+            <div class="card-body"><span class="badge">鲁菜</span><h3>糖醋鲤鱼</h3></div></div>
+          <div class="flip-face flip-back"><span class="badge">鲁菜</span><h3>糖醋鲤鱼</h3><p>黄河鲤鱼炸至金黄，头尾高昂如跃龙门，糖醋芡汁裹身，外酥里嫩、酸甜开胃。</p>
+            <p class="flip-extra">先炸定型再复炸增脆，浇汁要匀要快，成菜有“吱吱”声。</p></div>
+        </div>
+      </article>
+      <article class="card flip-card reveal" style="--i:2">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><img src="https://aka.doubaocdn.com/l/G2xaFCG4nw" alt="麻婆豆腐照片">
+            <div class="card-body"><span class="badge">川菜</span><h3>麻婆豆腐</h3></div></div>
+          <div class="flip-face flip-back"><span class="badge">川菜</span><h3>麻婆豆腐</h3><p>嫩豆腐配牛肉末与郫县豆瓣、花椒面，麻辣鲜香烫嫩，红油亮而不燥。</p>
+            <p class="flip-extra">口味六字诀：麻、辣、鲜、香、烫、嫩；勾芡讲“三推三芡”。</p></div>
+        </div>
+      </article>
+      <article class="card flip-card reveal" style="--i:3">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><img src="https://aka.doubaocdn.com/l/CoAd71RwjN" alt="白切鸡照片">
+            <div class="card-body"><span class="badge">粤菜</span><h3>白切鸡</h3></div></div>
+          <div class="flip-face flip-back"><span class="badge">粤菜</span><h3>白切鸡</h3><p>白浸至皮爽肉滑，骨中微带血色为佳，蘸姜葱油食用，清淡鲜美、保留本味。</p>
+            <p class="flip-extra">粤式冷盘之首，广式酒楼宴席必备，讲“鸡有鸡味”。</p></div>
+        </div>
+      </article>
+      <article class="card flip-card reveal" style="--i:4">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><img src="https://aka.doubaocdn.com/l/a7v9Usei2d" alt="松鼠桂鱼照片">
+            <div class="card-body"><span class="badge">苏菜</span><h3>松鼠桂鱼</h3></div></div>
+          <div class="flip-face flip-back"><span class="badge">苏菜</span><h3>松鼠桂鱼</h3><p>桂鱼改刀成松鼠形，炸至定型后浇滚热糖醋汁，外脆里嫩、形声兼备。</p>
+            <p class="flip-extra">上桌浇汁时吱吱作响，酷似松鼠叫声，故名。</p></div>
+        </div>
+      </article>
+      <article class="card flip-card reveal" style="--i:5">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><img src="https://aka.doubaocdn.com/l/Vaa596H63j" alt="西湖醋鱼照片">
+            <div class="card-body"><span class="badge">浙菜</span><h3>西湖醋鱼</h3></div></div>
+          <div class="flip-face flip-back"><span class="badge">浙菜</span><h3>西湖醋鱼</h3><p>草鱼饿养去泥味，沸水汆至断生，糖醋轻芡，鲜嫩带蟹味、酸甜适口。</p>
+            <p class="flip-extra">又名“叔嫂传珍”，传为民间叔嫂互助的温情故事。</p></div>
+        </div>
+      </article>
+      <article class="card flip-card reveal" style="--i:6">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><img src="https://aka.doubaocdn.com/l/OXTxQA1F5d" alt="佛跳墙照片">
+            <div class="card-body"><span class="badge">闽菜</span><h3>佛跳墙</h3></div></div>
+          <div class="flip-face flip-back"><span class="badge">闽菜</span><h3>佛跳墙</h3><p>海参、鲍鱼、干贝、鸡鸭等十余种原料分层入坛，酒坛密封慢煨，汤稠味厚。</p>
+            <p class="flip-extra">闽菜之王，制作技艺列入国家级非物质文化遗产。</p></div>
+        </div>
+      </article>
+      <article class="card flip-card reveal" style="--i:7">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><img src="https://aka.doubaocdn.com/l/QvfAol1DmV" alt="东坡肉照片">
+            <div class="card-body"><span class="badge">浙菜</span><h3>东坡肉</h3></div></div>
+          <div class="flip-face flip-back"><span class="badge">浙菜</span><h3>东坡肉</h3><p>五花肉切方块，黄酒代水、慢火焖炖，色泽红亮、肥而不腻，酥烂成形而不塌。</p>
+            <p class="flip-extra">取自苏轼《猪肉颂》“慢着火、少着水，火候足时它自美”。</p></div>
+        </div>
+      </article>
+  </div>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="container">
+  <div class="section-head reveal"><span class="section-eyebrow">Timeline</span><h2 class="section-title">名菜的时间轴</h2>
+    <p class="section-desc">今天熟悉的“名菜”，是几千年饮食技艺与生活方式层层叠加的结果。</p></div>
+  <div class="timeline reveal">
+    <div class="tl-item"><div class="era">先秦 · 钟鸣鼎食</div><h4>礼制中的饮食</h4><p>鼎、簋、豆等礼器决定食物的呈现方式，“食不厌精，脍不厌细”确立了精细处理食材的传统。</p></div>
+    <div class="tl-item"><div class="era">唐宋 · 市井酒肆</div><h4>城市饮食的繁荣</h4><p>长安、汴京、临安酒肆茶坊林立，菜单开始细分，点菜、外卖、夜市出现，为后世菜系积累菜式。</p></div>
+    <div class="tl-item"><div class="era">明清 · 菜系成型</div><h4>地方风味定名</h4><p>物产流通与人口迁徙促成风味分化，鲁川粤苏等地方菜系逐渐定名，宴席规制与菜谱著述大量出现。</p></div>
+    <div class="tl-item"><div class="era">近现代 · 传承与非遗</h4><h4>技艺进入名录</h4><p>烤鸭、佛跳墙、龙井虾仁等制作技艺陆续列入非物质文化遗产，名菜从餐桌走向公共文化记忆。</p></div>
+  </div>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="container">
+  <div class="section-head reveal"><span class="section-eyebrow">Recipe</span><h2 class="section-title">名菜菜谱拆解</h2>
+    <p class="section-desc">以烤鸭与糖醋鲤鱼为例，拆成五个关键环节，便于课堂讲解与实操对照。</p></div>
+  <div class="recipe-list reveal">
+      <div class="recipe-row"><div class="recipe-no">01</div>
+        <div><h4>选料</h4><p>鸭子选填饲足日的中鸭，皮薄肉嫩；鲤鱼取活杀，改刀后立即下锅。</p></div></div>
+      <div class="recipe-row"><div class="recipe-no">02</div>
+        <div><h4>预处</h4><p>烤鸭经打气、掏膛、烫皮、挂糖色、风干数小时，使表皮干爽紧致。</p></div></div>
+      <div class="recipe-row"><div class="recipe-no">03</div>
+        <div><h4>火候</h4><p>挂炉明火或焖炉暗火，取“皮酥、肉嫩、色红”三要到；鱼则八成热油一次定型。</p></div></div>
+      <div class="recipe-row"><div class="recipe-no">04</div>
+        <div><h4>调味</h4><p>糖醋汁以糖、醋、酱油按比例熬至挂勺，起锅前淋明油增亮。</p></div></div>
+      <div class="recipe-row"><div class="recipe-no">05</div>
+        <div><h4>装盘</h4><p>片鸭一百零八片为旧例，皮肉分开上桌；鱼头尾高昂，浇汁即席。</p></div></div>
+  </div>
+  <div class="fact-grid" style="margin-top:26px">
+    <div class="fact reveal"><div class="ficon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg></div><div><h4>看色</h4><p>名菜讲究“色”先入眼：烤鸭枣红发亮、松鼠桂鱼金红挂汁、东坡肉红亮透润，色泽即是火候的证据。</p></div></div>
+    <div class="fact reveal"><div class="ficon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16"/><path d="M8 8v8"/><path d="M16 8v8"/></svg></div><div><h4>闻香</h4><p>起锅前的一勺明油、一撮花椒面、一撮葱花，往往决定香气层次，闻香即可判断调味是否到位。</p></div></div>
+    <div class="fact reveal"><div class="ficon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3v18"/><circle cx="15" cy="9" r="5"/></svg></div><div><h4>品味</h4><p>先尝本味再看复合味：咸鲜是否立得住、酸甜是否平衡、麻辣是否过燥，是品评名菜的三个落点。</p></div></div>
+  </div>
+  <div style="margin-top:26px" class="reveal">
+    <div class="section-head" style="margin-bottom:14px"><span class="section-eyebrow">Key Words</span><h2 class="section-title" style="font-size:22px">名菜关键词</h2></div>
+    <div class="tag-cloud"><span>挂炉</span><span>焖炉</span><span>片皮</span><span>糖色</span><span>复炸</span><span>挂汁</span><span>三推三芡</span><span>白浸</span><span>姜葱油</span><span>改刀</span><span>造型菜</span><span>慢火焖炖</span><span>黄酒代水</span><span>坛煨</span><span>分层码放</span></div>
+  </div>
+</div></section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">寻味中华 · CHINESE FOOD HERITAGE</p>
+      <p>一菜一世界，一味一千年。一口一味，把中国的味道记下来。这里是一个开放的美食记录社区。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="cuisines.html">八大菜系</a></li>
+        <li><a href="dishes.html">名菜图谱</a></li>
+        <li><a href="snacks.html">小吃点心</a></li>
+        <li><a href="culture.html">饮食文化</a></li>
+        <li><a href="demo.html">作品演示</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系我们</h4>
+      <p>投稿一道菜 · 提供一张老照片</p>
+      <p>社区邮箱：hello@xunwei.community</p>
+      <p><a href="contact.html">进入联系页 →</a></p>
+    </div>
+  </div>
+  <div class="footer-copy"><p>© <span id="year"></span> 寻味中华 版权所有　|　转载请注明出处　|　图片版权归原作者所有</p></div>
+</footer>
+</div>
+
+<div class="modal" id="aboutModal" role="dialog" aria-modal="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <h3>关于寻味中华</h3>
+    <p>一个记录中国味道的开放社区。我们把地域、菜系、名菜、小吃与节气食俗串成几条线索，让每一道菜都能找到它的水土与来处。</p>
+  </div>
+</div>
+
+<div class="food-modal" id="foodModal" aria-hidden="true">
+  <div class="food-modal-backdrop" data-food-close></div>
+  <div class="food-modal-panel" role="dialog" aria-modal="true">
+    <button class="food-modal-close" data-food-close aria-label="关闭">×</button>
+    <header class="food-modal-head">
+      <h3 class="food-modal-title" id="foodModalTitle">标题</h3>
+      <div class="food-modal-desc" id="foodModalDesc">说明</div>
+    </header>
+    <div class="food-grid" id="foodModalGrid"></div>
+  </div>
+</div>
+
+<div id="toast-container" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="返回顶部"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
+
+<script src="https://fastly.jsdelivr.net/npm/swiper@11.0.3/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

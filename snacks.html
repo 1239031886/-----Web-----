@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>小吃点心 · 寻味中华</title>
+<meta name="description" content="寻味中华——一个记录中国味道的开放社区：地域风味、八大菜系、名菜小吃与节气食俗。">
+<link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/swiper@11.0.3/swiper-bundle.min.css">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="snacks">
+<div class="bg-mesh"></div><div class="bg-noise"></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div class="site">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">味</span><span class="brand-text"><strong>寻味中华</strong><small>CHINESE FOOD HERITAGE</small></span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg></button>
+    <nav class="site-nav" id="siteNav">
+      <a href="index.html">首页</a>
+      <a href="cuisines.html">八大菜系</a>
+      <a href="dishes.html">名菜图谱</a>
+      <a href="snacks.html" class="active">小吃点心</a>
+      <a href="culture.html">饮食文化</a>
+      <a href="contact.html">联系</a>
+      <a href="demo.html">作品演示</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero"><div class="container"><span class="badge">Snacks</span><h1>小吃点心</h1><p>街头巷尾 · 一口一个的地方</p></div></section>
+
+<section class="section"><div class="container">
+  <div class="section-head reveal"><span class="section-eyebrow">Clock Ranking</span><h2 class="section-title">转一圈，吃掉一座城</h2>
+    <p class="section-desc">八样点心排在一只表盘上。点任意刻度，指针会转到它，右侧同步换图换文。</p></div>
+  <div class="clock-wrap reveal">
+    <div>
+      <div class="clock">
+        <div class="clock-hand" aria-hidden="true"></div>
+        <div class="tick" data-i="0"><span class="n">1</span>冰糖葫芦</div>
+        <div class="tick" data-i="1"><span class="n">2</span>馄饨</div>
+        <div class="tick" data-i="2"><span class="n">3</span>煎饼果子</div>
+        <div class="tick" data-i="3"><span class="n">4</span>热干面</div>
+        <div class="tick" data-i="4"><span class="n">5</span>担担面</div>
+        <div class="tick" data-i="5"><span class="n">6</span>驴肉火烧</div>
+        <div class="tick" data-i="6"><span class="n">7</span>双皮奶</div>
+        <div class="tick" data-i="7"><span class="n">8</span>桂花糕</div>
+        <div class="clock-center"><div><div class="top">寻味钟表</div><div class="nm" id="clockName">冰糖葫芦</div><div style="font-size:11px;opacity:.85" id="clockBadge">北京 · 第 1 名</div></div></div>
+      </div>
+      <p class="clock-note">点击刻度 → 指针就位</p>
+    </div>
+    <div class="clock-detail">
+      <span class="badge">EIGHT O'CLOCK</span>
+      <h3 id="clockTitle">冰糖葫芦</h3>
+      <img id="clockImg" src="https://aka.doubaocdn.com/l/dGCNhGKbp2" alt="冰糖葫芦">
+      <p id="clockDesc">山楂裹糖，脆壳一咬即破，酸甜醒神。 冬日庙会的一串红。</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="container">
+  <div class="section-head reveal"><span class="section-eyebrow">North & South</span><h2 class="section-title">南北双味 · 同一口，两种做法</h2>
+    <p class="section-desc">不列表，摆两摊：一摊面香扎实，一摊米香精巧。</p></div>
+  <div class="snack-compare reveal">
+    <div class="sc-card">
+      <div class="sc-head"><img src="https://aka.doubaocdn.com/l/7ZwtXrFUer" alt="北方小吃"><h3>北 · 面香扎实</h3></div>
+      <ul>
+        <li><b>主料</b><span>小麦面粉、杂粮面，讲究筋道与麦香</span></li>
+        <li><b>口味</b><span>咸鲜、酱香，重油重盐更耐饿</span></li>
+        <li><b>手法</b><span>擀、烙、炸、蒸，份量实在</span></li>
+        <li><b>场景</b><span>早点摊、庙会、赶集，站着吃完就走</span></li>
+      </ul>
+    </div>
+    <div class="sc-card">
+      <div class="sc-head"><img src="https://aka.doubaocdn.com/l/max5XWjjif" alt="南方小吃"><h3>南 · 米香甜巧</h3></div>
+      <ul>
+        <li><b>主料</b><span>稻米、糯米粉，讲究软糯与米香</span></li>
+        <li><b>口味</b><span>清甜、鲜滑，甜咸各有分寸</span></li>
+        <li><b>手法</b><span>蒸、煮、包、卷，重造型与口感层次</span></li>
+        <li><b>场景</b><span>茶楼、糖水铺、夜市，配一壶茶慢慢吃</span></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="container">
+  <div class="section-head reveal"><span class="section-eyebrow">A Day of Snacks</span><h2 class="section-title">一天四时辰</h2>
+    <p class="section-desc">小吃有自己的钟点：清晨、午后、夜里、节庆。</p></div>
+  <div class="time-line">
+    <div class="time-card reveal"><div class="t">07:00</div><h4>早点摊</h4><p>煎饼果子、热干面、豆浆油条。热气腾腾，五分钟解决一顿。</p></div>
+    <div class="time-card reveal"><div class="t">15:00</div><h4>茶楼</h4><p>虾饺、桂花糕、双皮奶。一盅两件，坐着说话。</p></div>
+    <div class="time-card reveal"><div class="t">21:00</div><h4>夜市</h4><p>烤串、馄饨、糖水。灯亮起来，胃才真正醒。</p></div>
+    <div class="time-card reveal"><div class="t">节庆</div><h4>庙会 · 年节</h4><p>糖葫芦、驴肉火烧、年糕。人多，吃的是热闹。</p></div>
+  </div>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="container">
+  <div class="section-head reveal"><span class="section-eyebrow">Flip Gallery</span><h2 class="section-title">八样点心 · 翻面看门道</h2>
+    <p class="section-desc">正面是模样，背面是吃法与来历。</p></div>
+  <div class="grid-4">
+      <article class="card flip-card reveal" style="--i:0">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><img src="https://aka.doubaocdn.com/l/dGCNhGKbp2" alt="冰糖葫芦">
+            <div class="card-body"><span class="badge">北京</span><h3>冰糖葫芦</h3><p>山楂裹糖，脆壳一咬即破，酸甜醒神。</p></div></div>
+          <div class="flip-face flip-back"><span class="badge">北京 · 小吃</span><h3>冰糖葫芦</h3>
+            <p>冬日庙会的一串红。</p><p class="flip-extra">吃法提示：趁热、现做、少加料，先尝本味。</p></div>
+        </div>
+      </article>
+      <article class="card flip-card reveal" style="--i:1">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><img src="https://aka.doubaocdn.com/l/NVVczaSHIP" alt="馄饨">
+            <div class="card-body"><span class="badge">江南</span><h3>馄饨</h3><p>薄皮鲜肉，清汤里漂着虾皮与紫菜。</p></div></div>
+          <div class="flip-face flip-back"><span class="badge">江南 · 小吃</span><h3>馄饨</h3>
+            <p>皮薄如纸，汤清味正。</p><p class="flip-extra">吃法提示：趁热、现做、少加料，先尝本味。</p></div>
+        </div>
+      </article>
+      <article class="card flip-card reveal" style="--i:2">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><img src="https://aka.doubaocdn.com/l/7ZwtXrFUer" alt="煎饼果子">
+            <div class="card-body"><span class="badge">天津</span><h3>煎饼果子</h3><p>绿豆面摊薄，打蛋刷酱，夹油条或薄脆。</p></div></div>
+          <div class="flip-face flip-back"><span class="badge">天津 · 小吃</span><h3>煎饼果子</h3>
+            <p>一摊一转一卷，早点功夫。</p><p class="flip-extra">吃法提示：趁热、现做、少加料，先尝本味。</p></div>
+        </div>
+      </article>
+      <article class="card flip-card reveal" style="--i:3">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><img src="https://aka.doubaocdn.com/l/tnxmaOcSe2" alt="热干面">
+            <div class="card-body"><span class="badge">武汉</span><h3>热干面</h3><p>碱面掸得弹滑，芝麻酱拌到根根挂酱。</p></div></div>
+          <div class="flip-face flip-back"><span class="badge">武汉 · 小吃</span><h3>热干面</h3>
+            <p>武汉人“过早”的标配。</p><p class="flip-extra">吃法提示：趁热、现做、少加料，先尝本味。</p></div>
+        </div>
+      </article>
+      <article class="card flip-card reveal" style="--i:4">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><img src="https://aka.doubaocdn.com/l/xeRmcel5Ri" alt="担担面">
+            <div class="card-body"><span class="badge">四川</span><h3>担担面</h3><p>肉臊芽菜打底，红油花椒提味，小碗出香。</p></div></div>
+          <div class="flip-face flip-back"><span class="badge">四川 · 小吃</span><h3>担担面</h3>
+            <p>挑担叫卖，故称担担。</p><p class="flip-extra">吃法提示：趁热、现做、少加料，先尝本味。</p></div>
+        </div>
+      </article>
+      <article class="card flip-card reveal" style="--i:5">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><img src="https://aka.doubaocdn.com/l/kxqBzlV6Mk" alt="驴肉火烧">
+            <div class="card-body"><span class="badge">河北</span><h3>驴肉火烧</h3><p>火烧起酥，夹卤驴肉与青椒，热吃最香。</p></div></div>
+          <div class="flip-face flip-back"><span class="badge">河北 · 小吃</span><h3>驴肉火烧</h3>
+            <p>天上龙肉，地上驴肉。</p><p class="flip-extra">吃法提示：趁热、现做、少加料，先尝本味。</p></div>
+        </div>
+      </article>
+      <article class="card flip-card reveal" style="--i:6">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><img src="https://aka.doubaocdn.com/l/I5pqTq7soY" alt="双皮奶">
+            <div class="card-body"><span class="badge">广东</span><h3>双皮奶</h3><p>水牛奶两次结皮，蛋清蒸炖，甜而不腻。</p></div></div>
+          <div class="flip-face flip-back"><span class="badge">广东 · 小吃</span><h3>双皮奶</h3>
+            <p>关键是“两次结皮”。</p><p class="flip-extra">吃法提示：趁热、现做、少加料，先尝本味。</p></div>
+        </div>
+      </article>
+      <article class="card flip-card reveal" style="--i:7">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><img src="https://aka.doubaocdn.com/l/max5XWjjif" alt="桂花糕">
+            <div class="card-body"><span class="badge">江南</span><h3>桂花糕</h3><p>米粉蒸制，缀糖桂花，清甜软糯。</p></div></div>
+          <div class="flip-face flip-back"><span class="badge">江南 · 小吃</span><h3>桂花糕</h3>
+            <p>米香里开出一朵花。</p><p class="flip-extra">吃法提示：趁热、现做、少加料，先尝本味。</p></div>
+        </div>
+      </article>
+  </div>
+  <div class="note-box reveal" style="margin-top:22px"><strong>点单笔记</strong><span>小吃讲究“现做现吃”。打包回锅，脆的变软、滑的变老；能吃多少点多少，趁热最好。</span></div>
+</div></section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">寻味中华 · CHINESE FOOD HERITAGE</p>
+      <p>一口一味，把中国的味道记下来。这里是一个开放的美食记录社区：欢迎投稿你家乡的那道菜。</p>
+    </div>
+    <div>
+      <h4>逛逛</h4>
+      <ul>
+        <li><a href="cuisines.html">八大菜系</a></li>
+        <li><a href="dishes.html">名菜图谱</a></li>
+        <li><a href="snacks.html">小吃点心</a></li>
+        <li><a href="culture.html">饮食文化</a></li>
+        <li><a href="demo.html">作品演示</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>一起做</h4>
+      <p>投稿一道菜 · 提供一张老照片 · 说说你家的年饭</p>
+      <p><a href="contact.html">进入联系页 →</a></p>
+      <p>社区邮箱：hello@xunwei.community</p>
+    </div>
+  </div>
+  <div class="footer-copy"><p>© <span id="year"></span> 寻味中华 · 社区内容仅供交流　|　图片版权归原作者所有</p></div>
+</footer>
+</div>
+
+<div class="modal" id="aboutModal" role="dialog" aria-modal="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <h3>关于寻味中华</h3>
+    <p>一个记录中国味道的开放社区。我们把地域、菜系、名菜、小吃与节气食俗串成几条线索，让每一道菜都能找到它的水土与来处。</p>
+  </div>
+</div>
+
+<div class="food-modal" id="foodModal" aria-hidden="true">
+  <div class="food-modal-backdrop" data-food-close></div>
+  <div class="food-modal-panel" role="dialog" aria-modal="true">
+    <button class="food-modal-close" data-food-close aria-label="关闭">×</button>
+    <header class="food-modal-head">
+      <h3 class="food-modal-title" id="foodModalTitle">标题</h3>
+      <div class="food-modal-desc" id="foodModalDesc">说明</div>
+    </header>
+    <div class="food-grid" id="foodModalGrid"></div>
+  </div>
+</div>
+
+<div id="toast-container" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="返回顶部"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
+
+<script src="https://fastly.jsdelivr.net/npm/swiper@11.0.3/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>首页 · 寻味中华</title>
+<meta name="description" content="寻味中华——一个记录中国味道的开放社区，按地域、菜系、名菜、小吃与节气食俗，收藏一桌一菜里的来处。">
+<link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/swiper@11.0.3/swiper-bundle.min.css">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<div class="bg-mesh"></div><div class="bg-noise"></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div class="site">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">味</span><span class="brand-text"><strong>寻味中华</strong><small>CHINESE FOOD HERITAGE</small></span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg></button>
+    <nav class="site-nav" id="siteNav">
+      <a href="index.html" class="active">首页</a>
+      <a href="cuisines.html">八大菜系</a>
+      <a href="dishes.html">名菜图谱</a>
+      <a href="snacks.html">小吃点心</a>
+      <a href="culture.html">饮食文化</a>
+      <a href="contact.html">联系</a>
+      <a href="demo.html">作品演示</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== 顶部：四地域轮播 ===== -->
+<section class="banner">
+  <div class="swiper home-banner">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide" data-region="north">
+        <img src="https://aka.doubaocdn.com/l/Y9tSIH2VAn" alt="北方风味">
+        <div class="banner-caption"><span class="badge">北方 · 华北东北</span><h3>北 · 厚味</h3><p>面食当家，火候足、汤宽味厚</p><span class="num">01</span></div>
+      </div>
+      <div class="swiper-slide" data-region="south">
+        <img src="https://aka.doubaocdn.com/l/CoAd71RwjN" alt="南方风味">
+        <div class="banner-caption"><span class="badge">南方 · 江南华南</span><h3>南 · 清鲜</h3><p>米食为底，清甜细腻、汤水足</p><span class="num">02</span></div>
+      </div>
+      <div class="swiper-slide" data-region="east">
+        <img src="https://aka.doubaocdn.com/l/a7v9Usei2d" alt="东部沿海">
+        <div class="banner-caption"><span class="badge">东部 · 沿海沿江</span><h3>东 · 江海</h3><p>河鲜海味，刀工与造型见长</p><span class="num">03</span></div>
+      </div>
+      <div class="swiper-slide" data-region="west">
+        <img src="https://aka.doubaocdn.com/l/G2xaFCG4nw" alt="西南山珍">
+        <div class="banner-caption"><span class="badge">西南 · 川渝云贵</span><h3>西 · 山野</h3><p>麻辣鲜香，山货与香料见长</p><span class="num">04</span></div>
+      </div>
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+</section>
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="hero-badge"><i></i>开放的中国味道社区 · 持续更新</span>
+      <h1>一口一味，<br>把中国的味道<br>记下来</h1>
+      <p class="lead">从街角的糖葫芦，到宴席上的佛跳墙。<br>我们按地域、菜系与节气，收集每一道菜背后的水土与人心。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="cuisines.html">从菜系开始 <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#flavor">看风味图谱</a>
+        <button class="btn btn-ghost" data-modal-open>关于社区</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>4</b><span>风味分区</span></div>
+        <div class="stat"><b>8</b><span>大菜系</span></div>
+        <div class="stat"><b>24</b><span>节气食俗</span></div>
+      </div>
+    </div>
+    <div class="hero-collage reveal">
+      <div class="hc-card hc-1"><img src="https://aka.doubaocdn.com/l/OXTxQA1F5d" alt="佛跳墙"><span class="hc-tag">闽 · 一坛山海</span></div>
+      <div class="hc-card hc-2"><img src="https://aka.doubaocdn.com/l/max5XWjjif" alt="桂花糕"><span class="hc-tag">江南 · 甜而不腻</span></div>
+      <div class="hc-card hc-3"><img src="https://aka.doubaocdn.com/l/dGCNhGKbp2" alt="冰糖葫芦"><span class="hc-tag">北京 · 冬日脆响</span></div>
+      <div class="hc-card hc-4"><img src="https://aka.doubaocdn.com/l/I5pqTq7soY" alt="双皮奶"></div>
+      <div class="hc-note">今日一味：<b>大雪</b> · 羊肉炉配一碟腌菜</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 数据一览 ===== -->
+<section class="section" style="padding:6px 0 34px">
+  <div class="container">
+    <div class="stat-band reveal">
+      <div class="sb"><b>4</b><span>风味分区</span></div>
+      <div class="sb"><b>8</b><span>大菜系</span></div>
+      <div class="sb"><b>8</b><span>道名菜</span></div>
+      <div class="sb"><b>24</b><span>节气食俗</span></div>
+      <div class="sb"><b>16</b><span>复合味型</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 风味图谱 ===== -->
+<section class="section" id="flavor" style="padding-top:0">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="section-eyebrow">Flavor Atlas</span>
+      <h2 class="section-title">风味图谱</h2>
+      <p class="section-desc">一桌菜有它的秩序：南北、家宴、器皿、茶席。</p>
+    </div>
+
+    <div class="flavor-reel reveal">
+      <div class="fr-slide" style="background-image:url('https://aka.doubaocdn.com/l/QvfAol1DmV')"></div>
+      <div class="fr-slide" style="background-image:url('https://aka.doubaocdn.com/l/Vaa596H63j')"></div>
+      <div class="fr-slide" style="background-image:url('https://aka.doubaocdn.com/l/wVhfyULjL3')"></div>
+      <span class="fr-scan"></span>
+      <div class="fr-cap"><b>灶火 · 餐桌 · 人间</b><span>三帧风味，慢慢看</span></div>
+    </div>
+
+    <div class="bento-grid">
+      <article class="entry-tile reveal" style="--i:0" data-tile="ns">
+        <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=900&q=80&auto=format&fit=crop" alt="南北风味">
+        <div class="mask"><span>南北风味 · 一桌百味</span></div>
+        <div class="tile-body"><span class="badge">地方风味</span><h3>南北风味</h3><p>咸鲜与清甜，各守一方水土。</p></div>
+      </article>
+      <article class="entry-tile reveal" style="--i:1" data-tile="family">
+        <img src="https://aka.doubaocdn.com/l/QvfAol1DmV" alt="家宴滋味">
+        <div class="mask"><span>家常滋味 · 团聚温情</span></div>
+        <div class="tile-body"><span class="badge">家常滋味</span><h3>家宴滋味</h3><p>一锅一汤，盛的是时节与团圆。</p></div>
+      </article>
+      <article class="entry-tile reveal" style="--i:2" data-tile="vessel">
+        <img src="https://aka.doubaocdn.com/l/OXTxQA1F5d" alt="一器一礼">
+        <div class="mask"><span>一器一礼 · 碗筷杯碟</span></div>
+        <div class="tile-body"><span class="badge">餐桌礼仪</span><h3>一器一礼</h3><p>器有定式，席有次序。</p></div>
+      </article>
+      <article class="entry-tile reveal" style="--i:3" data-tile="tea">
+        <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=900&q=80&auto=format&fit=crop" alt="茶与饮食">
+        <div class="mask"><span>茶席待客 · 餐后一盏</span></div>
+        <div class="tile-body"><span class="badge">茶席待客</span><h3>茶与饮食</h3><p>客来奉茶，餐后一盏解腻。</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 四块地方 ===== -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-eyebrow">Four Regions</span>
+      <h2 class="section-title">把中国分成四块，各有各的一口</h2>
+      <p class="section-desc">点开顶部任一张图，能看到这一方的物产、口味与四道代表吃食。</p>
+    </div>
+    <div class="quote-band reveal" style="margin-bottom:26px">
+      “凡饮食之法，皆以水土为本。”<br><small>—— 物产定食材，气候定发酵，日子定一餐的节奏</small>
+    </div>
+    <div class="grid-4">
+      <div class="card reveal" style="--i:0;cursor:default;padding:20px">
+        <span class="badge">北方</span><h3 style="margin:10px 0 8px;font-size:19px">厚味实在</h3>
+        <p style="font-size:13px;color:var(--ink-soft);margin-bottom:12px">小麦与畜牧为底，烧炖焖炸，汤宽味厚。</p>
+        <div class="tag-cloud"><span>面食</span><span>酱香</span><span>火候足</span></div>
+      </div>
+      <div class="card reveal" style="--i:1;cursor:default;padding:20px">
+        <span class="badge">南方</span><h3 style="margin:10px 0 8px;font-size:19px">清鲜细腻</h3>
+        <p style="font-size:13px;color:var(--ink-soft);margin-bottom:12px">稻米为主，重本味，汤水与甜品见长。</p>
+        <div class="tag-cloud"><span>米食</span><span>清甜</span><span>汤水足</span></div>
+      </div>
+      <div class="card reveal" style="--i:2;cursor:default;padding:20px">
+        <span class="badge">东部</span><h3 style="margin:10px 0 8px;font-size:19px">江海之鲜</h3>
+        <p style="font-size:13px;color:var(--ink-soft);margin-bottom:12px">河鲜海味入馔，讲究刀工、造型与原味。</p>
+        <div class="tag-cloud"><span>河鲜</span><span>刀工</span><span>原味</span></div>
+      </div>
+      <div class="card reveal" style="--i:3;cursor:default;padding:20px">
+        <span class="badge">西南</span><h3 style="margin:10px 0 8px;font-size:19px">山野辛香</h3>
+        <p style="font-size:13px;color:var(--ink-soft);margin-bottom:12px">麻辣酸香，山货、菌子与复合调味并重。</p>
+        <div class="tag-cloud"><span>麻辣</span><span>酸香</span><span>山货</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 入口 ===== -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="section-eyebrow">Explore</span>
+      <h2 class="section-title">走进中华美食</h2>
+      <p class="section-desc">四个栏目，四条线索，任选一口进入。</p>
+    </div>
+    <div class="grid-4">
+      <a class="entry-v2 reveal" href="cuisines.html" style="--i:0">
+        <div class="ev-img"><img src="https://aka.doubaocdn.com/l/g64QHeV4hO" alt="八大菜系"><span class="ev-no">01</span>
+          <div class="ev-title"><h3>八大菜系</h3><span>鲁 · 川 · 粤 · 苏 · 浙 · 闽 · 湘 · 徽</span></div></div>
+        <div class="ev-body"><p>八味巡礼，点击即读</p><span class="ev-go"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></div>
+      </a>
+      <a class="entry-v2 reveal" href="dishes.html" style="--i:1">
+        <div class="ev-img"><img src="https://aka.doubaocdn.com/l/a7v9Usei2d" alt="名菜图谱"><span class="ev-no">02</span>
+          <div class="ev-title"><h3>名菜图谱</h3><span>八道硬菜 · 做法与品鉴</span></div></div>
+        <div class="ev-body"><p>一菜一谱，火候有据</p><span class="ev-go"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></div>
+      </a>
+      <a class="entry-v2 reveal" href="snacks.html" style="--i:2">
+        <div class="ev-img"><img src="https://aka.doubaocdn.com/l/kxqBzlV6Mk" alt="小吃点心"><span class="ev-no">03</span>
+          <div class="ev-title"><h3>小吃点心</h3><span>钟表榜单 · 南北双味</span></div></div>
+        <div class="ev-body"><p>街头巷尾，一口一个</p><span class="ev-go"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></div>
+      </a>
+      <a class="entry-v2 reveal" href="culture.html" style="--i:3">
+        <div class="ev-img"><img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=900&q=80&auto=format&fit=crop" alt="饮食文化"><span class="ev-no">04</span>
+          <div class="ev-title"><h3>饮食文化</h3><span>五问五答 · 四季二十四节气</span></div></div>
+        <div class="ev-body"><p>吃之外，还有讲究</p><span class="ev-go"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 跑马灯 ===== -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span class="marq-item" data-tile="ns">南北风味</span><span class="marq-item" data-tile="family">家宴滋味</span><span class="marq-item" data-tile="vessel">一器一礼</span><span class="marq-item" data-tile="tea">茶与饮食</span>
+    <span>鲁菜</span><span>川菜</span><span>粤菜</span><span>苏菜</span><span>浙菜</span><span>闽菜</span><span>湘菜</span><span>徽菜</span>
+    <span class="marq-item" data-tile="ns">南北风味</span><span class="marq-item" data-tile="family">家宴滋味</span><span class="marq-item" data-tile="vessel">一器一礼</span><span class="marq-item" data-tile="tea">茶与饮食</span>
+    <span>鲁菜</span><span>川菜</span><span>粤菜</span><span>苏菜</span><span>浙菜</span><span>闽菜</span><span>湘菜</span><span>徽菜</span>
+  </div>
+</div>
+
+<!-- ===== 页脚 ===== -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">寻味中华 · CHINESE FOOD HERITAGE</p>
+      <p>一口一味，把中国的味道记下来。这里是一个开放的美食记录社区：欢迎投稿你家乡的那道菜。</p>
+    </div>
+    <div>
+      <h4>逛逛</h4>
+      <ul>
+        <li><a href="cuisines.html">八大菜系</a></li>
+        <li><a href="dishes.html">名菜图谱</a></li>
+        <li><a href="snacks.html">小吃点心</a></li>
+        <li><a href="culture.html">饮食文化</a></li>
+        <li><a href="demo.html">作品演示</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>一起做</h4>
+      <p>投稿一道菜 · 提供一张老照片 · 说说你家的年饭</p>
+      <p><a href="contact.html">进入联系页 →</a></p>
+      <p>社区邮箱：hello@xunwei.community</p>
+    </div>
+  </div>
+  <div class="footer-copy"><p>© <span id="year"></span> 寻味中华 · 社区内容仅供交流　|　图片版权归原作者所有</p></div>
+</footer>
+</div>
+
+<!-- 关于社区 -->
+<div class="modal" id="aboutModal" role="dialog" aria-modal="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <h3>关于寻味中华</h3>
+    <p>一个记录中国味道的开放社区。我们把地域、菜系、名菜、小吃与节气食俗串成几条线索，让每一道菜都能找到它的水土与来处。</p>
+    <p style="margin-top:10px">这里没有标准答案，只有各家各户的做法与记忆。欢迎把你家的那一口写给我们。</p>
+  </div>
+</div>
+
+<!-- 详情弹窗 -->
+<div class="food-modal" id="foodModal" aria-hidden="true">
+  <div class="food-modal-backdrop" data-food-close></div>
+  <div class="food-modal-panel" role="dialog" aria-modal="true">
+    <button class="food-modal-close" data-food-close aria-label="关闭">×</button>
+    <header class="food-modal-head">
+      <h3 class="food-modal-title" id="foodModalTitle">标题</h3>
+      <div class="food-modal-desc" id="foodModalDesc">说明</div>
+    </header>
+    <div class="food-grid" id="foodModalGrid"></div>
+  </div>
+</div>
+
+<div id="toast-container" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="返回顶部"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
+
+<script src="https://fastly.jsdelivr.net/npm/swiper@11.0.3/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
